@@ -1,0 +1,1 @@
+# buffalo_life_cycle_mindmap
